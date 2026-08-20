@@ -1,4 +1,5 @@
-# Olá, sou Alexandre Kovaleski Fochi 👋
+# Alexandre Kovaleski Fochi 
+### Analista de Dados Jr. | SQL | Big Data | Databricks | Python | Power BI | Qlik Sense Cloud | Excel
 
 Profissional focado em análise de dados, Business Intelligence e automação de processos, transformando rotinas operacionais e grandes volumes de dados em soluções analíticas mais rápidas e confiáveis.
 
