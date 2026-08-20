@@ -1,17 +1,50 @@
-### Olá! Eu sou Alexandre Kovaleski Fochi
+# Olá, sou Alexandre Kovaleski Fochi 👋
 
-- 🔭 Atualmente buscando vagas na área de Análise de Dados;
+Profissional focado em análise de dados, Business Intelligence e automação de processos, transformando rotinas operacionais e grandes volumes de dados em soluções analíticas mais rápidas e confiáveis.
 
-##
+Atualmente trabalho principalmente com **Qlik Sense Cloud, SQL, ETL, modelagem de dados e automação de processos de RH e negócio**.
 
-- Graduado em Ciências da Computação na Atitus Educação e pós-graduando em Ciência de Dados, tenho uma forte paixão por Big Data, Ciência de Dados, Machine Learning e Inteligência Artificial. Desenvolvendo meu projeto de conclusão de curso, apliquei e aprofundei meus conhecimentos em Machine Learning, onde desenvolvolvi um modelo para Predição de Produtividade Agrícola. Essa experiência me proporcionou habilidades práticas em pré-processamento de dados, treinamento e avaliação de modelos, visualização de resultados, fortalecendo minha capacidade de traduzir desafios em soluções baseadas em dados.
+## 🚀 Impacto profissional
 
-- A combinação da minha formação acadêmica com projetos pessoais e experiências profissionais anteriores tem me proporcionado um sólido entendimento das melhores práticas em tecnologia. Em meus empregos anteriores, desenvolvi competências em atendimento ao cliente, lógica de programação e SQL, fortalecendo minha capacidade de resolver problemas de forma eficaz.
+- 📊 Desenvolvimento e automação de **8 dashboards de remuneração variável**
+- 👥 Processamento de dados de aproximadamente **8.000–9.000 colaboradores**
+- 🏢 Soluções utilizadas em operações envolvendo **64 lojas**
+- ⚡ Redução de processos que levavam **2–3 dias para aproximadamente 20 minutos**
+- 📄 Eliminação de mais de **20 planilhas manuais e 15 relatórios operacionais**
 
-- Estou sempre em busca de novas oportunidades de aprendizado e crescimento, tanto no ambiente acadêmico quanto no profissional, e comprometido em expandir meu conhecimento e habilidades na área de tecnologia.
+## 🛠️ Tecnologias
 
-##
-- 📲Contatos:
+**Business Intelligence**
+Qlik Sense · Qlik Cloud · Data Visualization · KPI Design
+
+**Dados**
+SQL · ETL · Data Modeling · QVD · Data Analysis
+
+**Programação**
+Python · Pandas · Machine Learning
+
+**Banco de Dados**
+SQL Server · Oracle SQL · PostgreSQL
+
+## 📚 Formação
+
+🎓 Ciências da Computação — Atitus Educação  
+📊 Pós-graduação em Ciência de Dados
+
+Meu trabalho acadêmico também inclui aplicações de Machine Learning, como desenvolvimento de modelos de predição utilizando dados agrícolas.
+
+## 📌 Projetos em destaque
+
+### 📊 People Analytics / Remuneração Variável
+Automação de processos de remuneração variável utilizando Qlik Sense Cloud, integração de diferentes fontes de dados e construção de indicadores para milhares de colaboradores.
+
+### 🤖 Machine Learning — Predição de Produtividade Agrícola
+Projeto desenvolvido utilizando técnicas de preparação de dados, treinamento, avaliação e comparação de modelos de Machine Learning.
+
+### 🔄 ETL & Data Modeling
+Projetos envolvendo transformação, integração e modelagem de dados para aplicações analíticas e Business Intelligence.
+
+## 📫 Contato
 <div> 
   <a href = "mailto:akovaleski@live.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
   <a href = "https://www.linkedin.com/in/alexandrefochi/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
