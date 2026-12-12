@@ -1,46 +1,43 @@
-# Alexandre Kovaleski Fochi 
-### Analista de Dados Jr. | SQL | Big Data | Databricks | Python | Power BI | Qlik Sense Cloud | Excel
+# Alexandre Kovaleski Fochi
+### BI & People Analytics | Responsável pelo ETL e BI de RH | Qlik Sense · Qlik Script · SQL
 
-Profissional focado em análise de dados, Business Intelligence e automação de processos, transformando rotinas operacionais e grandes volumes de dados em soluções analíticas mais rápidas e confiáveis.
+Sou Analista de Dados no **Comercial Zaffari** e respondo pelos processos de **ETL e Business Intelligence da área de Recursos Humanos**, em um time de 7 analistas, cada um dedicado a uma área de negócio.
 
-Atualmente trabalho principalmente com **Qlik Sense Cloud, SQL, ETL, modelagem de dados e automação de processos de RH e negócio**.
+Integro dados do Metadados, do Consinco, de APIs de terceiros e de planilhas no SharePoint. Apoio a administração do tenant do Qlik com extensões e temas personalizados e participo da migração do sistema de RH da Metadados para a Senior, mapeando os dados e reconstruindo as bases que alimentam os painéis.
 
 ## 🚀 Impacto profissional
 
-- 📊 Desenvolvimento e automação de **8 dashboards de remuneração variável**
-- 👥 Processamento de dados de aproximadamente **8.000–9.000 colaboradores**
-- 🏢 Soluções utilizadas em operações envolvendo **64 lojas**
-- ⚡ Redução de processos que levavam **2–3 dias para aproximadamente 20 minutos**
-- 📄 Eliminação de mais de **20 planilhas manuais e 15 relatórios operacionais**
+- 🔄 Entrei durante a migração do **Power BI para o Qlik Sense Cloud**, quando o RH tinha 4 painéis
+- 📊 Hoje são cerca de **40 painéis**, acessados por **mais de 100 pessoas** (diretoria, gerências, RH, Operações e Comercial) com controle de acesso por usuário (RLS)
+- 🧭 Cobrem turnover, absenteísmo, headcount, quadro de lotação, despesas de pessoal, DRE, treinamentos, ponto, terceiros e cotas de aprendizes e PCDs
+- 💰 Mais de **12 painéis de remuneração variável**, usados no pagamento de **mais de 6 mil colaboradores**
+- ⚡ Cálculo que levava **2 a 3 dias** em planilhas passou a ser gerado em **cerca de 20 minutos**, sem etapas manuais
 
 ## 🛠️ Tecnologias
 
-**Business Intelligence**
-Qlik Sense · Qlik Cloud · Power BI · DAX · Power Query · Excel · KPI Design
+**Principais**
+Qlik Sense · Qlik Script · SQL · ETL · Modelagem de dados · RLS
 
-**Dados & Big Data**
-SQL · ETL · Data Modeling · QVD · Databricks · PySpark · Spark SQL · Delta Lake
-
-**Programação**
-Python · Pandas · Scikit-learn · PyCaret · Machine Learning
+**Também trabalho com**
+Power BI · DAX · Python · Pandas · Databricks · PySpark · Excel
 
 **Banco de Dados**
 SQL Server · Oracle SQL · PostgreSQL
 
 ## 📚 Formação
 
-🎓 Ciências da Computação — Atitus Educação  
-📊 Pós-graduação em Ciência de Dados
+🎓 Bacharelado em Ciência da Computação — Atitus Educação (2022–2025)  
+📊 Trilha de Ciência de Dados — Alura (em andamento)
 
-Meu trabalho acadêmico também inclui aplicações de Machine Learning, como desenvolvimento de modelos de predição utilizando dados agrícolas.
+**Certificações:** Databricks Fundamentals Accreditation · Fundamentos de Engenharia de Dados (Data Science Academy) · Desenvolvedor Qlik Sense 2.0 (Udemy)
 
 ## 📌 Projetos em destaque
 
 ### 📊 People Analytics / Remuneração Variável
-Automação de processos de remuneração variável utilizando Qlik Sense Cloud, integração de diferentes fontes de dados e construção de indicadores para milhares de colaboradores. *Projeto corporativo: demonstrações com dados fictícios no [portfólio](https://alexandrekovaleski.github.io).*
+Painéis de RH e de remuneração variável no Qlik Sense Cloud. *Projeto corporativo: demonstrações com dados fictícios no [portfólio](https://alexandrekovaleski.github.io).*
 
-### 🤖 [Machine Learning — Predição de Produtividade Agrícola](https://github.com/AlexandreKovaleski/Dados-TCC)
-TCC: modelos de regressão para prever a produtividade de trigo no Sul do Brasil a partir de dados climáticos, com engenharia de features temporais e comparação de modelos (PyCaret, LightGBM).
+### 🤖 [Machine Learning — Predição de Produtividade do Trigo](https://github.com/AlexandreKovaleski/Dados-TCC)
+TCC: modelo de Machine Learning que prevê a produtividade do trigo com dados do IBGE e do INMET (**R² de 0,85**), com engenharia de features temporais e comparação de modelos (PyCaret, LightGBM).
 
 ### 📈 [Dashboards Power BI](https://github.com/AlexandreKovaleski/dashboards_power_bi)
 Dashboards com ETL em Power Query, modelagem Star Schema e medidas DAX.
