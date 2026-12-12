@@ -16,13 +16,13 @@ Atualmente trabalho principalmente com **Qlik Sense Cloud, SQL, ETL, modelagem d
 ## 🛠️ Tecnologias
 
 **Business Intelligence**
-Qlik Sense · Qlik Cloud · Data Visualization · KPI Design
+Qlik Sense · Qlik Cloud · Power BI · DAX · Power Query · Excel · KPI Design
 
-**Dados**
-SQL · ETL · Data Modeling · QVD · Data Analysis
+**Dados & Big Data**
+SQL · ETL · Data Modeling · QVD · Databricks · PySpark · Spark SQL · Delta Lake
 
 **Programação**
-Python · Pandas · Machine Learning
+Python · Pandas · Scikit-learn · PyCaret · Machine Learning
 
 **Banco de Dados**
 SQL Server · Oracle SQL · PostgreSQL
@@ -37,20 +37,26 @@ Meu trabalho acadêmico também inclui aplicações de Machine Learning, como de
 ## 📌 Projetos em destaque
 
 ### 📊 People Analytics / Remuneração Variável
-Automação de processos de remuneração variável utilizando Qlik Sense Cloud, integração de diferentes fontes de dados e construção de indicadores para milhares de colaboradores.
+Automação de processos de remuneração variável utilizando Qlik Sense Cloud, integração de diferentes fontes de dados e construção de indicadores para milhares de colaboradores. *Projeto corporativo: demonstrações com dados fictícios no [portfólio](https://alexandrekovaleski.github.io).*
 
-### 🤖 Machine Learning — Predição de Produtividade Agrícola
-Projeto desenvolvido utilizando técnicas de preparação de dados, treinamento, avaliação e comparação de modelos de Machine Learning.
+### 🤖 [Machine Learning — Predição de Produtividade Agrícola](https://github.com/AlexandreKovaleski/Dados-TCC)
+TCC: modelos de regressão para prever a produtividade de trigo no Sul do Brasil a partir de dados climáticos, com engenharia de features temporais e comparação de modelos (PyCaret, LightGBM).
 
-### 🔄 ETL & Data Modeling
-Projetos envolvendo transformação, integração e modelagem de dados para aplicações analíticas e Business Intelligence.
+### 📈 [Dashboards Power BI](https://github.com/AlexandreKovaleski/dashboards_power_bi)
+Dashboards com ETL em Power Query, modelagem Star Schema e medidas DAX.
+
+### ⚡ [Big Data com Databricks](https://github.com/AlexandreKovaleski/trabalhos_databricks)
+Pipelines de dados com PySpark, Spark SQL e Delta Lake.
+
+### 🗄️ [Modelagem de Banco de Dados](https://github.com/AlexandreKovaleski/DbAluguelDeFilmes)
+Banco PostgreSQL normalizado (3FN) com scripts DDL, DML e consultas analíticas.
 
 ## 📫 Contato
 <div> 
-  <a href = "mailto:akovaleski@live.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+  <a href = "https://alexandrekovaleski.github.io" target="_blank"><img src="https://img.shields.io/badge/-Portf%C3%B3lio-%23222?style=for-the-badge&logo=githubpages&logoColor=white" target="_blank"></a>
+  <a href = "mailto:akovaleski@live.com"><img src="https://img.shields.io/badge/-E--mail-%230078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" target="_blank"></a>
   <a href = "https://www.linkedin.com/in/alexandrefochi/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
   <a href = "https://www.instagram.com/alexandrekovaleski/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-    <a href = "http://wa.me/5554996595252" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" target="_blank"></a>
 </div>
 
   
